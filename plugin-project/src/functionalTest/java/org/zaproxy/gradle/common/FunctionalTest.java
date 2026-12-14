@@ -68,4 +68,8 @@ public abstract class FunctionalTest {
     protected static void assertTaskFailed(BuildResult result, String taskName) {
         assertTaskOutcome(result, taskName, TaskOutcome.FAILED);
     }
+
+    protected static void assertTaskUpToDate(BuildResult result, String taskName) {
+        assertTaskOutcome(result, taskName, TaskOutcome.UP_TO_DATE);
+    }
 }

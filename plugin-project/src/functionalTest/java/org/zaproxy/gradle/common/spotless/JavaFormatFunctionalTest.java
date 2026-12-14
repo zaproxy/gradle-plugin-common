@@ -37,7 +37,7 @@ class JavaFormatFunctionalTest extends JavaFunctionalTest {
         // When
         BuildResult result = build(SPOTLESS_APPLY);
         // Then
-        assertTaskSuccess(result, SPOTLESS_APPLY);
+        assertTaskUpToDate(result, SPOTLESS_APPLY);
         assertThat(javaFile).content().isEqualTo(CONTENT_JAVA_FILE);
     }
 
